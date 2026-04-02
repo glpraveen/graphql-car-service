@@ -34,7 +34,7 @@ github URL : https://github.com/glpraveen/graphql-car-service
 
 
 # 2. Change into the project directory
-cd apollo-graphql-examples/graphql-car-service
+cd graphql-car-service
 
 # 3. Install dependencies
 npm install
