@@ -29,7 +29,9 @@ No database, no Docker, nothing else needed.
 
 ```bash
 # 1. Clone the repository
-git git clone https://github.com/glpraveen/apollo-graphql-examples.git
+git clone https://github.com/glpraveen/graphql-car-service.git
+github URL : https://github.com/glpraveen/graphql-car-service
+
 
 # 2. Change into the project directory
 cd apollo-graphql-examples/graphql-car-service
